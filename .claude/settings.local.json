@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip list *)",
+      "Bash(python3 -c \"import sys; sys.path.insert\\(0, '/home/sina/PycharmProjects/UAVsoundDetectionPlayground/.venv/lib/python3.14/site-packages'\\); import pkg_resources; print\\('\\\\n'.join\\([f'{d.project_name}=={d.version}' for d in pkg_resources.working_set]\\)\\)\")",
+      "Bash(grep -r \"^import\\\\|^from\" /home/sina/PycharmProjects/UAVsoundDetectionPlayground/*.py)"
+    ]
+  }
+}
